@@ -1,1 +1,2 @@
-[[Why doesn't RiCal use the zone from Ruby times?]]
+[[Why doesn't RiCal use the zone from Ruby times]]?
+[[Where are the Specs for the RFC 2445 recurrence rule examples]]?
