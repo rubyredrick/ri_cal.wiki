@@ -1,6 +1,6 @@
 h1. Troubleshooting
 
-# [[I get an error about TZInfo being undefined?]]
+# [[I get an error about TZInfo being undefined]]
 
 h1. Time Zone Questions
 
