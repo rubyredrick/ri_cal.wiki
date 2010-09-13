@@ -1,3 +1,7 @@
+h1. Troubleshooting
+
+# [[I get an error about TZInfo being undefined?]]
+
 h1. Time Zone Questions
 
 # [[Why doesn't RiCal use the zone from Ruby times?]]
