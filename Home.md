@@ -1,0 +1,1 @@
+Welcome to the ri_cal wiki!
